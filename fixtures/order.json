@@ -1,0 +1,9 @@
+{
+  "order_id": "PO-1042",
+  "supplier": "Example Equipment Supply",
+  "amount_cents": 5000000,
+  "currency": "USD",
+  "workspace_id": "TDEMO1",
+  "approver_ids": ["UAPPROVER1"],
+  "approval_seconds": 600
+}
